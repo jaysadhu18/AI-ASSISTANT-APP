@@ -47,7 +47,7 @@ Check out the screenshots in the `sample apk/screenshots/` directory to see the 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/ai-assistant-flutter.git
+   git clone https://github.com/jaysadhu18/AI-ASSISTANT-APP.git
    cd ai-assistant-flutter
    ```
 
@@ -110,11 +110,6 @@ lib/
 └── main.dart       # App entry point
 ```
 
-## 📱 APK Downloads
-
-Ready-to-use APK files are available in the `sample apk/` directory:
-- `ai_assistant_14_01_2023_global.apk` (50MB) - Universal APK
-- `ai_assistant_14_01_2023_armv7.apk` (19MB) - ARMv7 optimized
 
 ## 🔧 Configuration
 
@@ -168,24 +163,7 @@ flutter build apk --release
 flutter build appbundle --release
 ```
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👨‍💻 Developer
-
-**Harsh H. Rajpurohit**
-
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
 
 ## 🙏 Acknowledgments
 
@@ -194,11 +172,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Flutter team for the amazing framework
 - All contributors and supporters
 
-## 📞 Support
-
-If you encounter any issues or have questions:
-- Create an issue on GitHub
-- Contact: your.email@example.com
 
 ---
 
